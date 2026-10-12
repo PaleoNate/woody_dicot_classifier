@@ -1,6 +1,6 @@
 # Predicting climbing habit in fossil dicot wood
 
-Code and data for **[PAPER TITLE]** (Jud et al., *New Phytologist*, [YEAR], [DOI]).
+Code and data for **[PAPER TITLE]** (Jud et al., *in review*, [YEAR], [DOI]).
 
 A Bayesian phylogenetic logistic regression (pGLMM) trained on the vessel anatomy of
 extant dicots predicts the probability that a stem was **non-self-supporting**
