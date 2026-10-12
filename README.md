@@ -1,6 +1,6 @@
 # Predicting climbing habit in fossil dicot wood
 
-Code and data for **[PAPER TITLE]** (Jud et al., *in review*, [YEAR], [DOI]).
+Code and data for **A model to predict growth habit in dicots from wood anatomy and detect lianas in the fossil record** (Jud et al., *in review*, [YEAR], [DOI]).
 
 A Bayesian phylogenetic logistic regression (pGLMM) trained on the vessel anatomy of
 extant dicots predicts the probability that a stem was **non-self-supporting**
@@ -12,8 +12,8 @@ from its relatives on a time-calibrated phylogeny.
 This repository does two things:
 
 1. **Reproduces the paper** (`analysis/`).
-2. **Classifies new specimens** (`classify/`): put your measurements in a CSV, run
-   one script, and get predictions plus a plot. No model fitting is needed.
+2. **Classifies new specimens** (`classify/`): users should put your measurements into a CSV file, run
+   the script, and get predictions plus a plot. No model fitting is needed.
 
 ---
 
