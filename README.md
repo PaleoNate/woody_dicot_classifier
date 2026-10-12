@@ -1,4 +1,4 @@
-# Predicting climbing habit in fossil dicot wood
+# Predicting growth habit in fossil dicot wood
 
 Code and data for **A model to predict growth habit in dicots from wood anatomy and detect lianas in the fossil record** (Jud et al., *in review*, [YEAR], [DOI]).
 
