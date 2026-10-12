@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code or the classifier, please cite the article in preferred-citation."
+title: "Code and data for predicting non-self-supporting growth habit in fossil dicot wood"
+version: 1.0.0
+date-released: 2026-10-09          # update when you tag the release
+license: MIT
+repository-code: "https://github.com/[USER]/[REPO]"
+doi: "10.5281/zenodo.[XXXXXXX]"    # Zenodo DOI for this release
+authors:
+  - family-names: Jud
+    given-names: Nathan
+    affiliation: William Jewell College
+    email: nathan.jud14@gmail.com
+  # add co-authors here, same format
+keywords:
+  - lianas
+  - wood anatomy
+  - fossil wood
+  - phylogenetic logistic regression
+  - brms
+preferred-citation:
+  type: article
+  title: "[PAPER TITLE]"
+  authors:
+    - family-names: Jud
+      given-names: Nathan
+    # add co-authors here, in paper order
+  journal: "New Phytologist"
+  year: 2026                        # update
+  volume: "[VOL]"
+  start: "[PAGE]"
+  doi: "[PAPER DOI]"
+references:
+  - type: article
+    title: "Do lianas really have wide vessels? Vessel diameter–stem length scaling in non-self-supporting plants"
+    authors:
+      - family-names: Rosell
+        given-names: Julieta A.
+      - family-names: Olson
+        given-names: Mark E.
+    journal: "Perspectives in Plant Ecology, Evolution and Systematics"
+    year: 2014
+    volume: "16"
+    start: "288"
+    end: "295"

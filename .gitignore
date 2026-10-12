@@ -1,0 +1,11 @@
+.Rproj.user/
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.DS_Store
+results/
+classifier_output/
+renv/library/
+renv/local/
+renv/staging/

@@ -1,0 +1,11 @@
+"habit","variant","count","n_total","percentage"
+"self-supporter","included.phloem",6,2129,0.3
+"non-self-supporter","included.phloem",0,273,0
+"self-supporter","peripheral.bundles",0,2129,0
+"non-self-supporter","peripheral.bundles",2,273,0.7
+"self-supporter","phloem.wedges",0,2129,0
+"non-self-supporter","phloem.wedges",28,273,10.3
+"self-supporter","segments",3,2129,0.1
+"non-self-supporter","segments",26,273,9.5
+"self-supporter","successive",50,2129,2.3
+"non-self-supporter","successive",31,273,11.4

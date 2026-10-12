@@ -1,0 +1,24 @@
+order,family,genus,species,Age,SD,VD,VF,groupID,variant,successive,included.phloem,medullary.bundles,peripheral.bundles,phloem.wedges,segments
+Ranunculales,NA,Atli,Atli morinii,72,2.8,198,11,1,segments,0,0,0,0,0,1
+Oxalidales,Connaraceae,Rourea,Rourea blatta,19,1,105,25,1,normal,0,0,0,0,0,0
+Lamiales,Bignoniaceae,Dolichandra,Dolichandra pacei,17.5,3.5,60,35,1,phloem wedges,0,0,0,0,1,0
+NA,NA,Munzingoxylon,Munzingoxylon delevoryasii,105,2.5,105,55,1,normal,0,0,0,0,0,0
+NA,NA,Rodoxylon,Rodoxylon scheetzii,105,1,91,38,1,normal,0,0,0,0,0,0
+Piperales,Aristolochiaceae,Aristolochioxylon,Aristolochioxylon prakashii,65,0.7,108,12,1,segments,0,0,0,0,0,1
+Ranunculales,Menispermaceae,Anamirta,Anamirta pfeifferi,65,1.7,225,96,1,successive,1,0,0,0,0,0
+Ranunculales,Lardizabalaceae,Lardizabaloxylon,Lardizabaloxylon cocculoides,68,2.5,116,19,1,segments,0,0,0,0,0,1
+NA,NA,Comoxia,Comoxia multiporosa,72,4,158,24,1,normal,0,0,0,0,0,0
+Myrtales,Myrtaceae,Fulleroxylon,Fulleroxylon armendarisense,70,4.5,109,16,1,normal,0,0,0,0,0,0
+Malpighiales,Calophyllaceae,Mammea,Mammea paramericana,19,1.8,84,36,0,normal,0,0,0,0,0,0
+NA,NA,Mcraeoxylon,Mcraeoxylon waddellii,72,3,58,67,0,normal,0,0,0,0,0,0
+Celastrales,Celastraceae,Baasia,Baasia armendarisense,70,14,37,25,0,normal,0,0,0,0,0,0
+Vitales,Vitaceae,Austrovideira,Austrovideira dettmannae,50,2.17,203,15,1,normal,0,0,0,0,0,0
+Ranunculales,Menispermaceae,Menispermoxylon,Menispermoxylon mowglii,39,6,190,4,1,successive,1,0,0,0,0,0
+NA,NA,Herendeenoxylon,Herendeenoxylon zuniense,90,6.6,62,40,0,normal,0,0,0,0,0,0
+NA,NA,Vasunum,Vasunum cretaceum,90,5.6,61,25,0,normal,0,0,0,0,0,0
+NA,NA,Frutecoxylon,Frutecoxylon yubariense,90,7,39,16,0,normal,0,0,0,0,0,0
+NA,NA,Hamamelidoxylon,Hamamelidoxylon obiraense,90,10,52,100,0,normal,0,0,0,0,0,0
+Fagales,Betulaceae,Alnus,Alnus scalariforme,30,15,50,160,0,normal,0,0,0,0,0,0
+Magnoliales,Magnoliaceae,Magnolia,Magnolia pageae,36,4.5,75,31,0,normal,0,0,0,0,0,0
+Laurales,NA,Paraphyllanthoxylon,Paraphyllanthoxylon vancouverense,89,38,118,7,0,normal,0,0,0,0,0,0
+Sapindales,Anacardiaceae,Rhus,Rhus palaeojavanica,30,5.4,150,14,0,normal,0,0,0,0,0,0
