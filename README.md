@@ -1,6 +1,6 @@
 # Predicting growth habit in fossil dicot wood
 
-Code and data for **A model to predict growth habit in dicots from wood anatomy and detect lianas in the fossil record** (Jud et al., *in review*, [YEAR], [DOI]).
+Code and data for **A model to predict growth habit in dicots from wood anatomy and detect lianas in the fossil record** (Jud et al., *accepted*, [YEAR], [DOI]).
 
 A Bayesian phylogenetic logistic regression (pGLMM) trained on the vessel anatomy of
 extant dicots predicts the probability that a stem was **non-self-supporting**
